@@ -8,7 +8,7 @@
 
 ## Репозиторий
 
-Планируемый адрес: https://github.com/lysha23/lab2-editors-Ivankov
+ https://github.com/lysha23/lab2-editors-Ivankov
 
 ## Цель работы
 
